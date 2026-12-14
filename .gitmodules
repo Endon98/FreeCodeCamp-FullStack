@@ -1,0 +1,3 @@
+[submodule "projects/my-celestial-body-project"]
+	path = projects/my-celestial-body-project
+	url = https://github.com/Endon98/MyCelestialBodyProject.git
